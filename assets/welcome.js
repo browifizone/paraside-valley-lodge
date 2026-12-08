@@ -50,7 +50,8 @@
 
   /* Bannière d'offres */
   var page=(location.pathname.split('/').pop()||'index.html');
-  if(!PROMOS.length||HIDE_ON.indexOf(page)>-1||get('wz_promo_closed')) return;
+  var nav0=doc.querySelector('nav#navbar')||doc.querySelector('nav');var fx0=nav0&&getComputedStyle(nav0).position==='fixed';function ecoTop(){var e=doc.querySelector('.ecosystem-nav');return e?Math.max(0,Math.round(e.getBoundingClientRect().bottom))+'px':''}
+  if(!PROMOS.length||HIDE_ON.indexOf(page)>-1||get('wz_promo_closed')){if(fx0){var f0=function(){nav0.style.top=ecoTop()};addEventListener('scroll',f0,{passive:true});addEventListener('resize',f0);f0();setTimeout(f0,300)}return}
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var bar=doc.createElement('div');
@@ -70,7 +71,7 @@
   var fixedNav=nav&&getComputedStyle(nav).position==='fixed';
   function offsetNav(){
     if(!fixedNav) return;
-    if(!bar.parentNode){nav.style.top='';return}
+    if(!bar.parentNode){nav.style.top=ecoTop();return}
     nav.style.top=Math.max(0,Math.round(bar.getBoundingClientRect().bottom))+'px';
   }
   if(fixedNav){addEventListener('scroll',offsetNav,{passive:true});addEventListener('resize',offsetNav);offsetNav();setTimeout(offsetNav,300)}
