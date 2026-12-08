@@ -7,7 +7,7 @@
   function setup(el){
     var fp=flatpickr(el,{
       dateFormat:'Y-m-d', altInput:true, altFormat:'D j M Y', altInputClass:el.className||'',
-      allowInput:false, disableMobile:true, locale:{firstDayOfWeek:1},
+      allowInput:false, disableMobile:true, static:true, monthSelectorType:'static', locale:{firstDayOfWeek:1},
       minDate:el.getAttribute('min')||null,
       defaultDate:el.value||null,
       onReady:function(s,d,inst){ inst.altInput.placeholder='Select a date'; inst.altInput.setAttribute('aria-label',/arrival|check-in/.test(el.id)?'Arrival date':'Departure date'); inst.altInput.id=''; }
