@@ -67,9 +67,10 @@ const pension=n * ((adults * PENSION_ADULT) + (small * PENSION_CHILD_UNDER_5) + 
 return { n, room, lodging, pension, total:lodging+pension };
 }
 function set(id, text){ const el=$(id); if(el) el.textContent=text; }
+function setv(id, text){ const el=$(id); if(el) el.value=text; }
 function updateSummary(){
 const t=totals();
-set('nights-display', t.n ? t.n + ' nuit' + (t.n>1?'s':'') : '— nuits');
+setv('nights-display', t.n ? t.n + ' nuit' + (t.n>1?'s':'') : '— nuits');
 set('sum-room', roomLabel(t.room));
 set('sum-checkin', dateFR($('check-in')?.value));
 set('sum-checkout', dateFR($('check-out')?.value));
