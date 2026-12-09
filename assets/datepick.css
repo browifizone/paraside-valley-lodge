@@ -36,3 +36,5 @@
 .flatpickr-calendar .flatpickr-day:hover{background:#d9b86c40;border-color:transparent}
 .flatpickr-calendar .flatpickr-day.selected,.flatpickr-calendar .flatpickr-day.selected:hover{background:#2f641f;border-color:#2f641f;color:#fff}
 input.flatpickr-input[readonly]{cursor:pointer}
+/* Barre de recherche de l'accueil : le calendrier garde une largeur confortable sur ordinateur */
+@media(min-width:721px){#home-booking-bar .bk-group:nth-child(-n+2){width:172px}#home-booking-bar .flatpickr-calendar.static{width:330px!important;min-width:330px}}

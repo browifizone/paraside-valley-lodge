@@ -1,7 +1,7 @@
 /* French calendar for the booking form (native date pickers follow the visitor's device language). */
 (function(){
   if(typeof flatpickr==='undefined') return;
-  var pairs=[['arrival','departure'],['check-in','check-out']];
+  var pairs=[['arrival','departure'],['check-in','check-out'],['home-checkin','home-checkout']];
   var nativeValue=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value');
   var nativeMin=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'min');
   function setup(el){
@@ -10,7 +10,7 @@
       allowInput:false, disableMobile:true, static:true, monthSelectorType:'static', locale:'fr',
       minDate:el.getAttribute('min')||null,
       defaultDate:el.value||null,
-      onReady:function(s,d,inst){ inst.altInput.placeholder='Choisir une date'; inst.altInput.setAttribute('aria-label',/arrival|check-in/.test(el.id)?'Date d’arrivée':'Date de départ'); inst.altInput.id=''; }
+      onReady:function(s,d,inst){ inst.altInput.placeholder='Choisir une date'; inst.altInput.setAttribute('aria-label',/arrival|check-in|home-checkin/.test(el.id)?'Date d’arrivée':'Date de départ'); inst.altInput.id=''; }
     });
     var busy=false;
     function cur(){ return fp.selectedDates[0]?fp.formatDate(fp.selectedDates[0],'Y-m-d'):''; }
