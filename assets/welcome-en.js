@@ -26,7 +26,7 @@
   },
   {
     "k": "Adventure at sea",
-    "t": "Masoala Sport Fishing",
+    "t": "Manga Beach Fishing Club",
     "x": "Complete your stay with a fishing trip in Antongil Bay.",
     "b": "Discover the fishing",
     "h": "https://mangabeachfishing-masoala.com/en"

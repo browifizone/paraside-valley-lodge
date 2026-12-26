@@ -26,7 +26,7 @@
   },
   {
     "k": "Aventure en mer",
-    "t": "Pêche sportive Masoala",
+    "t": "Manga Beach Fishing Club",
     "x": "Complétez votre séjour avec une sortie pêche en baie d’Antongil.",
     "b": "Découvrir la pêche",
     "h": "https://mangabeachfishing-masoala.com/"
